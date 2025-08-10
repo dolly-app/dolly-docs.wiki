@@ -17,6 +17,4 @@ This documentation covers the full lifecycle of the Dolly App – from requireme
 8. [DevOps & Deployment](08-DevOps-Deployment) – CI/CD pipelines, infrastructure setup, and deployment strategy.  
 9. [Compliance & Security](09-Compliance-Security) – Data protection, regulations, and security practices.  
 
----
 
-For contribution guidelines and version control, see the [Repository README](https://github.com/dolly-app/dolly-docs).
