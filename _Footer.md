@@ -1,7 +1,8 @@
 ---
 
-**Dolly App Documentation**  
-© 2025 dolly-app. All rights reserved.
-
-Repository: [dolly-docs](https://github.com/dolly-app/dolly-docs)  
-Organization: [dolly-app](https://github.com/dolly-app)  
+<p align="center">
+  <strong>Dolly App Documentation</strong><br>
+  © 2025 dolly-app. All rights reserved.<br><br>
+  Repository: <a href="https://github.com/dolly-app/dolly-docs">dolly-docs</a><br>
+  Organization: <a href="https://github.com/dolly-app">dolly-app</a>
+</p>
